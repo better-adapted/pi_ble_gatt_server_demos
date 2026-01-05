@@ -1,0 +1,3 @@
+[submodule "NUS_Demo/--force"]
+	path = NUS_Demo/--force
+	url = https://github.com/Kistler-Group/sdbus-cpp.git
